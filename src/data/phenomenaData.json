@@ -1,0 +1,27 @@
+{
+  "aurora": {
+    "name": "Blue/Violet Auroras",
+    "shaderColors": { "color1": "#2a00ff", "color2": "#8a2be2", "color3": "#00f0ff" },
+    "particleType": "ribbon"
+  },
+  "bioluminescence": {
+    "name": "Bioluminescence",
+    "shaderColors": { "color1": "#001133", "color2": "#0055ff", "color3": "#00ffff" },
+    "particleType": "sparkle"
+  },
+  "blueice": {
+    "name": "Blue Ice (Glaciers)",
+    "shaderColors": { "color1": "#d0eaff", "color2": "#8bd0ff", "color3": "#4aaee5" },
+    "particleType": "crystal"
+  },
+  "bluelagoon": {
+    "name": "Blue Lagoons and Lakes",
+    "shaderColors": { "color1": "#006688", "color2": "#1fe0d1", "color3": "#0099ff" },
+    "particleType": "fluid"
+  },
+  "blueflames": {
+    "name": "Volcanic Blue Flames",
+    "shaderColors": { "color1": "#0a00ff", "color2": "#00aaff", "color3": "#b500ff" },
+    "particleType": "fire"
+  }
+}
